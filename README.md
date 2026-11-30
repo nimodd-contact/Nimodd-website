@@ -1,11 +1,8 @@
-# Nimodd website
+# Nimodd website — français et anglais
 
-Site vitrine officiel de Nimodd.
+Site statique sans étape de build. Les pages françaises sont à la racine, les versions anglaises dans `en/`.
+La balise Search Console de `index.html` est conservée. `assets/js/language.js` choisit la langue selon le navigateur, puis la préférence FR/EN si elle est enregistrée. Aucun ciblage géographique ni outil analytique n’est ajouté.
 
-## Structure
-- `index.html` : accueil Nimodd
-- `tombward/index.html` : page Tombward
-- `tombward/privacy.html` : base de politique de confidentialité à compléter avant publication finale
-- `assets/` : styles, scripts et visuels
+Les pages `tombward/privacy.html` et `tombward/terms.html` concernent la version de test actuelle. Avant vente ou publicité réelle : compléter les informations légales du professionnel, les conditions de vente, garanties et médiation ; vérifier le traitement des données de l’AAB et du SDK publicitaire effectivement distribués. Ne pas présenter ce pack comme une validation juridique finale.
 
-Site statique : aucun build n'est nécessaire.
+Les visuels existants ne sont pas inclus dans le correctif ; ils doivent rester dans le dépôt.
